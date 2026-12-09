@@ -1,0 +1,15 @@
+metric,value
+variant,13.0
+n_files,806.0
+breeds,4.0
+cats,405.0
+dogs,401.0
+non_rgb,0.0
+false_jpg,0.0
+with_box,404.0
+width_min,117.0
+width_median,375.0
+width_max,1280.0
+height_min,149.0
+height_median,357.0
+height_max,1024.0
