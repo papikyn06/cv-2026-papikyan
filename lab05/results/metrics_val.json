@@ -1,16 +1,16 @@
 {
-  "variant": 13,
-  "model": "yolo11n.pt",
-  "epochs": 40,
-  "imgsz": 640,
-  "mAP50": 0.9507,
-  "mAP50_95": 0.7959,
-  "precision": 0.8737,
-  "recall": 0.8682,
-  "AP50_95_per_class": {
-    "Maine_Coon": 0.8740,
-    "Persian": 0.8948,
-    "chihuahua": 0.7315,
-    "miniature_pinscher": 0.6834
-  }
+ "variant": 13,
+ "model": "yolo11n.pt",
+ "epochs": 40,
+ "imgsz": 640,
+ "mAP50": 0.9507,
+ "mAP50_95": 0.7947,
+ "precision": 0.8736,
+ "recall": 0.869,
+ "AP50_95_per_class": {
+  "Maine_Coon": 0.8681,
+  "Persian": 0.8953,
+  "chihuahua": 0.7317,
+  "miniature_pinscher": 0.6838
+ }
 }
