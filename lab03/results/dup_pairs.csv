@@ -1,0 +1,7 @@
+rank,a,b,dist,mirror,exact,verdict
+0,Persian_134.jpg,Persian_321.jpg,0,False,True,same
+1,Persian_18.jpg,Persian_24.jpg,0,True,False,same
+2,Persian_189.jpg,Persian_304.jpg,0,False,False,same
+3,Persian_49.jpg,Persian_226.jpg,0,False,False,same
+4,Persian_185.jpg,Persian_205.jpg,1,False,False,same
+5,miniature_pinscher_70.jpg,miniature_pinscher_202.jpg,13,False,False,series
