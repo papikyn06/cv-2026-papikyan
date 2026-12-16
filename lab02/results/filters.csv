@@ -1,0 +1,12 @@
+filter,noise,ms,psnr,ssim
+bilateral,kind=sp amount=0.04,13.5917,18.832,0.3914
+gaussian3,kind=sp amount=0.04,2.4283,26.2334,0.6384
+gaussian5,kind=sp amount=0.04,0.2444,27.5164,0.6972
+gaussian7,kind=sp amount=0.04,0.6713,27.9212,0.7331
+mean3,kind=sp amount=0.04,0.5191,26.596,0.6458
+mean5,kind=sp amount=0.04,0.4788,27.4043,0.7007
+mean7,kind=sp amount=0.04,0.3083,26.7486,0.6951
+median3,kind=sp amount=0.04,0.4495,35.5648,0.9346
+median5,kind=sp amount=0.04,1.7257,31.7202,0.8571
+median7,kind=sp amount=0.04,17.2431,29.5846,0.7967
+none,kind=sp amount=0.04,0.0013,18.8433,0.4323
