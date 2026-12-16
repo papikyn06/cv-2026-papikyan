@@ -7,8 +7,6 @@
 
 ## Работы
 
-> Статус обновляйте после каждого коммита: «не начата» → «в работе» → «сдана». Ссылка ведёт в папку работы с её отчётом.
-
 | № | Тема | Папка | Статус |
 | --: | --- | --- | --- |
 | 1 | Среда, репозиторий и первый взгляд на данные | [lab01](lab01/) | сдана |
@@ -17,24 +15,17 @@
 | 4 | Классификация и перенос обучения | [lab04](lab04/) | сдана |
 | 5 | Детекция объектов | [lab05](lab05/) | сдана |
 
-## Итоговый проект
-
-> Вставьте ссылку на репозиторий команды.
-
 ## Как запустить
 
-Установите зависимости:
+В каждой папке есть отчёт, выполненный блокнот и результаты. Для запуска в Google Colab откройте нужную ссылку и выберите «Выполнить все». Вариант 13 задан заранее. Для работ 4 и 5 включите GPU.
+
+[Работа 1](https://colab.research.google.com/github/papikyn06/cv-2026-papikyan/blob/main/lab01/solution.ipynb) · [Работа 2](https://colab.research.google.com/github/papikyn06/cv-2026-papikyan/blob/main/lab02/solution.ipynb) · [Работа 3](https://colab.research.google.com/github/papikyn06/cv-2026-papikyan/blob/main/lab03/solution.ipynb) · [Работа 4](https://colab.research.google.com/github/papikyn06/cv-2026-papikyan/blob/main/lab04/solution.ipynb) · [Работа 5](https://colab.research.google.com/github/papikyn06/cv-2026-papikyan/blob/main/lab05/solution.ipynb)
+
+Для локального запуска установите зависимости в отдельном окружении Python 3.11 из корня репозитория.
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+jupyter lab
 ```
 
-Скачайте данные варианта из репозитория курса:
-
-```bash
-git clone https://github.com/ykvnkm/computer-vision-course.git
-cd computer-vision-course
-python data/get_data.py --variant 13
-```
-
-Порядок запуска каждой работы описан в README соответствующей папки.
+Первая ячейка подготовки данных скачивает вариант курса. При первом запуске нужен интернет. Работы 4 и 5 используют [групповое разбиение](lab03/results/split.csv) из работы 3.
