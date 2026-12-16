@@ -1,5 +1,7 @@
 # Лабораторная 3. Разметка и групповое разбиение
 
+[Открыть в Google Colab](https://colab.research.google.com/github/papikyn06/cv-2026-papikyan/blob/main/lab03/solution.ipynb) · [Выводы ячеек и изображения](results/README.md)
+
 ## Задача и запуск
 
 Проверить разметку Oxford-IIIT Pet, преобразовать рамки и маски, найти зависимые снимки и исключить их пересечение между выборками. Вариант 13 содержит 806 фотографий мейн-кунов, персидских кошек, чихуахуа и цвергпинчеров. Блокнот проверен локально в Jupyter. Запустите [блокнот](solution.ipynb) в Colab сверху вниз. Для проверки доступны [метки YOLO](results/yolo/labels/), [классы](results/yolo/data.yaml) и [аннотации COCO](results/coco.json).

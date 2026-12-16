@@ -1,5 +1,7 @@
 # Лабораторная 1. Первый взгляд на Oxford-IIIT Pet
 
+[Открыть в Google Colab](https://colab.research.google.com/github/papikyn06/cv-2026-papikyan/blob/main/lab01/solution.ipynb) · [Выводы ячеек и изображения](results/README.md)
+
 ## Задача
 
 Проверить изображения и разметку варианта 13, сравнить представления BGR и RGB и построить сводку по набору.
