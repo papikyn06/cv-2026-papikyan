@@ -64,7 +64,7 @@ miniature_pinscher  125.35  59.83         1.27     550.09
 
 **Ячейка 17**
 
-[![1.3 Освещённость, ячейка 17](preview/illumination.jpg)](illumination.png)
+![1.3 Освещённость, ячейка 17](illumination.png)
 
 ```text
               mean_L      std_L  color_shift
@@ -88,7 +88,7 @@ original   37.665431  54.259654     0.000000
 
 **Ячейка 22**
 
-[![1.5 Шум и фильтры, ячейка 22](preview/noise.jpg)](noise.png)
+![1.5 Шум и фильтры, ячейка 22](noise.png)
 
 ```text
 шум варианта: kind=sp amount=0.04
@@ -114,7 +114,7 @@ none       kind=sp amount=0.04   0.0013  18.8433  0.4323
 
 **Ячейка 26**
 
-[![1.5 Шум и фильтры, ячейка 26](preview/filters.jpg)](filters.png)
+![1.5 Шум и фильтры, ячейка 26](filters.png)
 
 **Ячейка 27**
 
@@ -144,7 +144,7 @@ Maine_Coon_168.jpg (384, 512, 3) значения trimap: [1 2 3]
 
 **Ячейка 33**
 
-[![2.1 Один кадр по шагам, ячейка 33](preview/pipeline.jpg)](pipeline.png)
+![2.1 Один кадр по шагам, ячейка 33](pipeline.png)
 
 ## 2.2 Функция `segment` и выбор канала
 
@@ -205,7 +205,7 @@ miniature_pinscher  0.425570   0.421843    1.572782     0.279074  0.697363
 
 **Ячейка 45**
 
-[![2.5 Лучшие и худшие маски, ячейка 45](preview/best_worst.jpg)](best_worst.png)
+![2.5 Лучшие и худшие маски, ячейка 45](best_worst.png)
 
 ## Выгрузка
 
