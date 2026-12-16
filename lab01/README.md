@@ -29,9 +29,9 @@
 | Файлы .jpg с другим форматом | 0 |
 | Снимки с XML-разметкой головы | 404 |
 
-![Примеры четырёх пород с рамками головы](results/samples_grid.png)
+[![Примеры четырёх пород с рамками головы](results/preview/samples_grid.jpg)](results/samples_grid.png)
 
-![Сравнение BGR, RGB, серого изображения и отражения](results/transforms.png)
+[![Сравнение BGR, RGB, серого изображения и отражения](results/preview/transforms.jpg)](results/transforms.png)
 
 В центре `Persian_105.jpg` OpenCV возвращает BGR [49, 89, 147]. После преобразования в RGB получается [147, 89, 49]. Если передать исходный массив в Matplotlib без преобразования, красный и синий каналы поменяются местами.
 

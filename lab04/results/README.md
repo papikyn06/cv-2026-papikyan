@@ -37,7 +37,7 @@ miniature_pinscher    145   28    28
 
 **Ячейка 13**
 
-![1.2 Фото в память и преобразования, ячейка 13](train_samples.png)
+[![1.2 Фото в память и преобразования, ячейка 13](preview/train_samples.jpg)](train_samples.png)
 
 ```text
 {'train': 574, 'val': 116, 'test': 116} | прочитано за 3 с
@@ -92,7 +92,7 @@ dtype: object
 
 **Ячейка 25**
 
-![2.1 Аугментации, ячейка 25](augmentation.png)
+[![2.1 Аугментации, ячейка 25](preview/augmentation.jpg)](augmentation.png)
 
 ## 2.2 Эксперименты
 
@@ -219,7 +219,7 @@ accuracy               0.9569  0.9569  0.9569    116.0
 
 **Ячейка 39**
 
-![2.5 Десять худших примеров, ячейка 39](worst10.png)
+[![2.5 Десять худших примеров, ячейка 39](preview/worst10.jpg)](worst10.png)
 
 ```text
 ['chihuahua_146.jpg', 'miniature_pinscher_192.jpg', 'Maine_Coon_268.jpg', 'Persian_126.jpg', 'Persian_144.jpg', 'Persian_25.jpg', 'Persian_267.jpg', 'miniature_pinscher_168.jpg', 'miniature_pinscher_198.jpg', 'Persian_111.jpg']
